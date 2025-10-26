@@ -1,0 +1,6 @@
+48
+1
+1761436880
+094b2dbff4339de96a93ddba5283726b
+{ "dimensions": Vector2i(128, 128) }
+1
